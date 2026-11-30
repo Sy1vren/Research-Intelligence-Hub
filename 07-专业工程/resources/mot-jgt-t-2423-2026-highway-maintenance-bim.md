@@ -43,7 +43,7 @@ status: "REVIEWED"
 ## 7. 关联资源
 - [FHWA LTBP InfoBridge Portal](fhwa-infobridge-portal.md)
 - [FHWA National Bridge Inventory 2026 Data](fhwa-nbi-data-2026.md)
-- [Bridge Vibration Intelligence 项目](../projects/bridge-vibration-analysis/README.md)
+- [Bridge Vibration Intelligence 项目](../../08-AI与编程/projects/bridge-vibration-analysis/README.md)
 
 ## 8. 原始来源
 - 交通运输部公告及官方附件入口：https://xxgk.mot.gov.cn/2020/jigou/glj/202611/t20261120_4228169.html
