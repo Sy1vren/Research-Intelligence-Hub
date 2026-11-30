@@ -20,15 +20,15 @@
 | 04 知识产权 | 4 | 0 | 0 | 4 项，均为 REVIEWED |
 | 05 学术论文 | 0 | 0 | 0 | 待建设 |
 | 06 科学研究 | 3 | 0 | 0 | 3 项，均为 REVIEWED |
-| 07 专业工程 | 8 | 1 | 0 | 7 项 REVIEWED，1 项 VERIFIED |
+| 07 专业工程 | 13 | 1 | 0 | 12 项 REVIEWED，1 项 VERIFIED |
 | 08 AI与编程 | 5 | 0 | 0 | 5 项，均为 REVIEWED |
 | 09 文献与数据 | 0 | 0 | 0 | 待建设 |
 | 10 项目管理 | 0 | 0 | 0 | 待建设 |
-| **合计** | **26** | **2** | **0** | **24 项 REVIEWED，0 项 DISCOVERED，2 项 VERIFIED** |
+| **合计** | **31** | **2** | **0** | **29 项 REVIEWED，0 项 DISCOVERED，2 项 VERIFIED** |
 
 ## 正式资源卡索引
 
-目前已建立 26 张资源卡：24 项为 REVIEWED、0 项为 DISCOVERED、2 项为 VERIFIED。VERIFIED 仅表示来源、版本、访问条件和许可元数据已核对，不代表已完成实际应用测试。
+目前已建立 31 张资源卡：29 项为 REVIEWED、0 项为 DISCOVERED、2 项为 VERIFIED。VERIFIED 仅表示来源、版本、访问条件和许可元数据已核对，不代表已完成实际应用测试。
 
 | 资源名称 | 模块 | 类型 | 状态 | 资源卡路径 |
 |---|---|---|---|---|
@@ -53,6 +53,11 @@
 | OpenSees Examples | 07 专业工程 | 有限元建模与结构分析示例 | REVIEWED | 07-专业工程/resources/opensees-official-examples.md |
 | FHWA National Bridge Inventory 2026 Data | 07 专业工程 | 桥梁基础设施公开数据集 | VERIFIED | 07-专业工程/resources/fhwa-nbi-data-2026.md |
 | FHWA Long-Term Bridge Performance InfoBridge Portal | 07 专业工程 | 桥梁性能数据平台/分析工具 | REVIEWED | 07-专业工程/resources/fhwa-infobridge-portal.md |
+| 公路桥梁技术状况评定标准（JTG/T 5230—2026） | 07 专业工程 | 推荐性行业标准/桥梁技术状况评定 | REVIEWED | 07-专业工程/resources/mot-jgt-t-5230-2026-bridge-condition-assessment.md |
+| 公路桥梁耐久性检测评定规程（JTG/T 5231—2026） | 07 专业工程 | 推荐性行业标准/桥梁耐久性检测评定 | REVIEWED | 07-专业工程/resources/mot-jgt-t-5231-2026-bridge-durability-inspection.md |
+| 公路水泥混凝土路面设计规范（JTG 3340—2026） | 07 专业工程 | 强制性行业标准/水泥混凝土路面设计 | REVIEWED | 07-专业工程/resources/mot-jtg-3340-2026-cement-concrete-pavement-design.md |
+| 公路养护工程设计规范（JTG/T 5410—2026） | 07 专业工程 | 推荐性行业标准/公路养护工程设计 | REVIEWED | 07-专业工程/resources/mot-jgt-t-5410-2026-highway-maintenance-engineering-design.md |
+| 公路工程信息模型养护应用标准（JTG/T 2423—2026） | 07 专业工程 | 推荐性行业标准/公路工程信息模型与养护 | REVIEWED | 07-专业工程/resources/mot-jgt-t-2423-2026-highway-maintenance-bim.md |
 | NumPy 官方文档与学习资源 | 08 AI与编程 | 科学计算/数值数组 | REVIEWED | 08-AI与编程/resources/numpy-scientific-computing.md |
 | SciPy 官方科学计算与信号处理指南 | 08 AI与编程 | 信号处理/频谱分析/数值算法 | REVIEWED | 08-AI与编程/resources/scipy-signal-processing.md |
 | pandas 官方文档与数据分析教程 | 08 AI与编程 | 数据读取/清洗/整理 | REVIEWED | 08-AI与编程/resources/pandas-data-analysis.md |
