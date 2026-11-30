@@ -49,7 +49,7 @@ status: "REVIEWED"
 ## 7. 关联资源
 - [公路工程信息模型养护应用标准（JTG/T 2423—2026）](mot-jgt-t-2423-2026-highway-maintenance-bim.md)
 - [公路养护工程设计规范（JTG/T 5410—2026）](mot-jgt-t-5410-2026-highway-maintenance-engineering-design.md)
-- [NASA Systems Engineering Handbook](../../../03-技术文档/resources/nasa-systems-engineering-handbook-rev2.md)
+- [NASA Systems Engineering Handbook](../../03-技术文档/resources/nasa-systems-engineering-handbook-rev2.md)
 
 ## 8. 原始来源
 - 交通运输部原文：https://xxgk.mot.gov.cn/xzgfxwj/202611/t20261119_4228049.html
