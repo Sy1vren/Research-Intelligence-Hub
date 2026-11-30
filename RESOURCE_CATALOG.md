@@ -20,15 +20,15 @@
 | 04 知识产权 | 4 | 0 | 0 | 4 项，均为 REVIEWED |
 | 05 学术论文 | 0 | 0 | 0 | 待建设 |
 | 06 科学研究 | 3 | 0 | 0 | 3 项，均为 REVIEWED |
-| 07 专业工程 | 13 | 1 | 0 | 12 项 REVIEWED，1 项 VERIFIED |
+| 07 专业工程 | 15 | 1 | 0 | 14 项 REVIEWED，1 项 VERIFIED |
 | 08 AI与编程 | 5 | 0 | 0 | 5 项，均为 REVIEWED |
 | 09 文献与数据 | 0 | 0 | 0 | 待建设 |
 | 10 项目管理 | 0 | 0 | 0 | 待建设 |
-| **合计** | **31** | **2** | **0** | **29 项 REVIEWED，0 项 DISCOVERED，2 项 VERIFIED** |
+| **合计** | **33** | **2** | **0** | **31 项 REVIEWED，0 项 DISCOVERED，2 项 VERIFIED** |
 
 ## 正式资源卡索引
 
-目前已建立 31 张资源卡：29 项为 REVIEWED、0 项为 DISCOVERED、2 项为 VERIFIED。VERIFIED 仅表示来源、版本、访问条件和许可元数据已核对，不代表已完成实际应用测试。
+目前已建立 33 张资源卡：31 项为 REVIEWED、0 项为 DISCOVERED、2 项为 VERIFIED。VERIFIED 仅表示来源、版本、访问条件和许可元数据已核对，不代表已完成实际应用测试。
 
 | 资源名称 | 模块 | 类型 | 状态 | 资源卡路径 |
 |---|---|---|---|---|
@@ -58,6 +58,8 @@
 | 公路水泥混凝土路面设计规范（JTG 3340—2026） | 07 专业工程 | 强制性行业标准/水泥混凝土路面设计 | REVIEWED | 07-专业工程/resources/mot-jtg-3340-2026-cement-concrete-pavement-design.md |
 | 公路养护工程设计规范（JTG/T 5410—2026） | 07 专业工程 | 推荐性行业标准/公路养护工程设计 | REVIEWED | 07-专业工程/resources/mot-jgt-t-5410-2026-highway-maintenance-engineering-design.md |
 | 公路工程信息模型养护应用标准（JTG/T 2423—2026） | 07 专业工程 | 推荐性行业标准/公路工程信息模型与养护 | REVIEWED | 07-专业工程/resources/mot-jgt-t-2423-2026-highway-maintenance-bim.md |
+| 公路建设项目可行性研究报告编制办法（交规划规〔2026〕6号） | 07 专业工程 | 行政规范性文件/公路建设项目可行性研究 | REVIEWED | 07-专业工程/resources/mot-highway-construction-feasibility-study-method-2026.md |
+| 公路隧道改扩建技术规范（JTG/T 3391—2026） | 07 专业工程 | 推荐性行业标准/公路隧道改扩建 | REVIEWED | 07-专业工程/resources/mot-jgt-t-3391-2026-highway-tunnel-reconstruction.md |
 | NumPy 官方文档与学习资源 | 08 AI与编程 | 科学计算/数值数组 | REVIEWED | 08-AI与编程/resources/numpy-scientific-computing.md |
 | SciPy 官方科学计算与信号处理指南 | 08 AI与编程 | 信号处理/频谱分析/数值算法 | REVIEWED | 08-AI与编程/resources/scipy-signal-processing.md |
 | pandas 官方文档与数据分析教程 | 08 AI与编程 | 数据读取/清洗/整理 | REVIEWED | 08-AI与编程/resources/pandas-data-analysis.md |
