@@ -18,17 +18,17 @@
 | 02 项目申报 | 1 | 0 | 0 | 1 项，REVIEWED |
 | 03 技术文档 | 2 | 1 | 0 | 1 项 REVIEWED，1 项 VERIFIED |
 | 04 知识产权 | 4 | 0 | 0 | 4 项，均为 REVIEWED |
-| 05 学术论文 | 0 | 0 | 0 | 待建设 |
+| 05 学术论文 | 6 | 0 | 0 | 6 项，均为 REVIEWED |
 | 06 科学研究 | 3 | 0 | 0 | 3 项，均为 REVIEWED |
 | 07 专业工程 | 15 | 1 | 0 | 14 项 REVIEWED，1 项 VERIFIED |
 | 08 AI与编程 | 5 | 0 | 0 | 5 项，均为 REVIEWED |
 | 09 文献与数据 | 0 | 0 | 0 | 待建设 |
 | 10 项目管理 | 0 | 0 | 0 | 待建设 |
-| **合计** | **33** | **2** | **0** | **31 项 REVIEWED，0 项 DISCOVERED，2 项 VERIFIED** |
+| **合计** | **39** | **2** | **0** | **37 项 REVIEWED，0 项 DISCOVERED，2 项 VERIFIED** |
 
 ## 正式资源卡索引
 
-目前已建立 33 张资源卡：31 项为 REVIEWED、0 项为 DISCOVERED、2 项为 VERIFIED。VERIFIED 仅表示来源、版本、访问条件和许可元数据已核对，不代表已完成实际应用测试。
+目前已建立 39 张资源卡：37 项为 REVIEWED、0 项为 DISCOVERED、2 项为 VERIFIED。VERIFIED 仅表示来源、版本、访问条件和许可元数据已核对，不代表已完成实际应用测试。
 
 | 资源名称 | 模块 | 类型 | 状态 | 资源卡路径 |
 |---|---|---|---|---|
@@ -42,6 +42,12 @@
 | 专利优先审查管理办法（国家知识产权局令第85号） | 04 知识产权 | 专利程序规则 | REVIEWED | 04-知识产权/resources/cnipa-priority-examination-measures-2026.md |
 | 国家知识产权局专利检索及分析系统 | 04 知识产权 | 官方专利检索与分析平台 | REVIEWED | 04-知识产权/resources/cnipa-patent-search-analysis-system.md |
 | 中国计算机软件著作权保护与登记规则 | 04 知识产权 | 软件著作权法规与登记规则 | REVIEWED | 04-知识产权/resources/china-software-copyright-protection-and-registration-rules.md |
+| 学术论文编写规则（GB/T 7713.2—2022） | 05 学术论文 | 国家标准/学术论文编写规则 | REVIEWED | 05-学术论文/resources/gb-t-7713-2-2022-academic-paper-presentation.md |
+| 信息与文献 参考文献著录规则（GB/T 7714—2025） | 05 学术论文 | 国家标准/参考文献著录规则 | REVIEWED | 05-学术论文/resources/gb-t-7714-2025-bibliographic-references.md |
+| IEEE Author Center：Structure Your Article | 05 学术论文 | 出版机构作者指南/论文结构 | REVIEWED | 05-学术论文/resources/ieee-author-center-article-structure.md |
+| IEEE Author Center：Submission and Peer Review Policies | 05 学术论文 | 出版伦理/投稿政策 | REVIEWED | 05-学术论文/resources/ieee-author-center-submission-and-ai-policy.md |
+| PRISMA 2020：系统综述报告规范 | 05 学术论文 | 系统综述报告规范 | REVIEWED | 05-学术论文/resources/prisma-2020-reporting-guideline.md |
+| CRediT Contributor Role Taxonomy（ANSI/NISO Z39.104-2022） | 05 学术论文 | 作者贡献分类标准 | REVIEWED | 05-学术论文/resources/credit-contributor-roles-taxonomy.md |
 | OSF Registrations and Preregistrations Guide | 06 科学研究 | 研究流程指南/模板 | REVIEWED | 06-科学研究/resources/osf-preregistration-guide.md |
 | MIT OCW Statistical Methods | 06 科学研究 | 开放课程/统计学 | REVIEWED | 06-科学研究/resources/mit-ocw-statistical-methods.md |
 | NSF Data Management and Sharing Plan Policy and Engineering Guidance | 06 科学研究 | 科研数据管理与共享政策指南 | REVIEWED | 06-科学研究/resources/nsf-data-management-sharing-plan-2026.md |
