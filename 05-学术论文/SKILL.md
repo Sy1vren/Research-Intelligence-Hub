@@ -490,3 +490,34 @@ AI 不得：
 **问题明确、方法科学、数据真实、论证严谨、引用规范、结论可信。**
 
 优秀的学术论文不是专业术语的堆砌，而是通过科学方法和可靠证据，对一个明确的问题作出有价值、可检验的回答。
+
+
+## 16. 本模块资源调用与论文工作流程
+
+### 16.1 中文论文规范与参考文献
+
+- 中文学术论文的组成与编排，可从 [GB/T 7713.2—2022](resources/gb-t-7713-2-2022-academic-paper-presentation.md) 的官方标准记录开始核对。
+- 参考文献著录应注意 [GB/T 7714—2025](resources/gb-t-7714-2025-bibliographic-references.md)：该标准自2026-07-01实施，并全部代替GB/T 7714—2015。
+- 不复制标准全文；具体条款以官方标准全文为准。目标期刊、会议或学校的具体要求仍需单独核对。
+
+### 16.2 工程类英文论文与出版政策
+
+- 工程与技术类英文期刊论文可参考 [IEEE Author Center 论文结构指南](resources/ieee-author-center-article-structure.md)，但它只代表IEEE出版体系的建议。
+- 投稿前可参考 [IEEE 投稿与同行评审政策](resources/ieee-author-center-submission-and-ai-policy.md)，特别核对既有发表、重复投稿、内容复用和AI辅助内容披露。
+- AI使用政策和期刊格式可能变化；每次投稿都必须重新打开目标期刊的当前作者指南，不能把单一出版商政策推广为普遍规则。
+
+### 16.3 系统综述与作者贡献
+
+- 只有在研究类型确属系统综述或Meta分析时，才考虑使用 [PRISMA 2020](resources/prisma-2020-reporting-guideline.md)；范围综述等类型应进一步检查适用扩展规范。
+- 多人合作论文可用 [CRediT](resources/credit-contributor-roles-taxonomy.md) 记录真实贡献角色。CRediT不单独决定作者资格和作者顺序。
+
+### 16.4 本模块工作模板
+
+- [科研论文结构规划模板](templates/research-article-outline-template.md)
+- [论文投稿前检查清单](templates/manuscript-pre-submission-checklist.md)
+- [系统综述方案与PRISMA跟踪模板](templates/systematic-review-protocol-and-prisma-tracking-template.md)
+- [论文作者贡献记录模板](templates/author-contribution-record-template.md)
+
+推荐顺序：明确研究问题与论文类型 → 读取目标期刊要求 → 组织方法与证据 → 撰写初稿 → 核对作者贡献和声明 → 使用投稿前清单复核 → 按投稿系统提交。
+
+所有模板均为RIH内部工作工具。尚未经过真实投稿任务的完整试填和复核，不得标记为ADAPTED。
