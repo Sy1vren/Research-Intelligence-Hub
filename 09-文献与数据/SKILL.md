@@ -907,3 +907,29 @@ AI辅助检索
 最终目标：
 
 建立一个可靠、可追溯、可复现、持续更新的科研文献与数据基础设施，为整个Research-Intelligence-Hub提供信息与证据支持。
+
+
+---
+
+## 十七、当前已入库资源与可用模板
+
+本模块已建立第一批资源卡和工作模板，具体状态以本模块资源索引及全局资源目录为准。
+
+### 权威平台资源
+- [OpenAlex API Reference](resources/openalex-api-reference.md)：开放学术元数据发现与筛选。
+- [Crossref REST API](resources/crossref-rest-api.md)：DOI 书目元数据核对。
+- [Zenodo Developer Documentation](resources/zenodo-developer-documentation.md)：公开研究成果和数据记录检索、归档及 DOI 管理。
+
+### 工作模板
+- [科研文献检索记录模板](templates/literature-search-log-template.md)：保存检索式、数据库、检索日期、筛选规则和结果数量。
+- [数据集接收与来源追溯模板](templates/dataset-intake-and-provenance-template.md)：在使用数据前检查来源、许可、隐私、质量和引用要求。
+
+### 建议执行顺序
+1. 明确研究问题并拆解检索概念。
+2. 使用 OpenAlex 发现候选记录，保存完整检索条件。
+3. 使用 Crossref 和出版方页面核对 DOI 与书目信息。
+4. 依据研究方案筛选文献，记录排除理由。
+5. 对数据集填写接收模板，先确认许可和伦理条件。
+6. 保存数据版本、处理过程、脚本和结果之间的追溯关系。
+
+以上模板由 RIH 自主整理，尚未经过团队真实项目完整试用；不得将模板存在等同于检索或数据管理流程已经通过实战验证。
