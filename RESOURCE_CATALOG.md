@@ -23,12 +23,12 @@
 | 07 专业工程 | 15 | 1 | 0 | 14 项 REVIEWED，1 项 VERIFIED |
 | 08 AI与编程 | 5 | 0 | 0 | 5 项，均为 REVIEWED |
 | 09 文献与数据 | 3 | 0 | 0 | 3 项，均为 REVIEWED |
-| 10 项目管理 | 0 | 0 | 0 | 待建设 |
-| **合计** | **42** | **2** | **0** | **40 项 REVIEWED，0 项 DISCOVERED，2 项 VERIFIED** |
+| 10 项目管理 | 2 | 0 | 0 | 2 项，均为 REVIEWED；另有3份模板和1项工作流 |
+| **合计** | **44** | **2** | **0** | **42 项 REVIEWED，0 项 DISCOVERED，2 项 VERIFIED** |
 
 ## 正式资源卡索引
 
-目前已建立 42 张资源卡：40 项为 REVIEWED、0 项为 DISCOVERED、2 项为 VERIFIED。VERIFIED 仅表示来源、版本、访问条件和许可元数据已核对，不代表已完成实际应用测试。
+目前已建立 44 张资源卡：42 项为 REVIEWED、0 项为 DISCOVERED、2 项为 VERIFIED。VERIFIED 仅表示来源、版本、访问条件和许可元数据已核对，不代表已完成实际应用测试。
 
 | 资源名称 | 模块 | 类型 | 状态 | 资源卡路径 |
 |---|---|---|---|---|
@@ -69,6 +69,8 @@
 | OpenAlex API Reference | 09 文献与数据 | 学术元数据平台/API | REVIEWED | 09-文献与数据/resources/openalex-api-reference.md |
 | Crossref REST API | 09 文献与数据 | DOI 注册元数据/API | REVIEWED | 09-文献与数据/resources/crossref-rest-api.md |
 | Zenodo Developer Documentation / REST API | 09 文献与数据 | 科研数据仓储/API | REVIEWED | 09-文献与数据/resources/zenodo-developer-documentation.md |
+| NASA Work Breakdown Structure (WBS) Handbook（2025） | 10 项目管理 | 项目管理指南/WBS | REVIEWED | 10-项目管理/resources/nasa-wbs-handbook-2025.md |
+| NASA Space Flight Program and Project Management Handbook（2022） | 10 项目管理 | 项目管理手册 | REVIEWED | 10-项目管理/resources/nasa-space-flight-project-management-handbook-2022.md |
 | NumPy 官方文档与学习资源 | 08 AI与编程 | 科学计算/数值数组 | REVIEWED | 08-AI与编程/resources/numpy-scientific-computing.md |
 | SciPy 官方科学计算与信号处理指南 | 08 AI与编程 | 信号处理/频谱分析/数值算法 | REVIEWED | 08-AI与编程/resources/scipy-signal-processing.md |
 | pandas 官方文档与数据分析教程 | 08 AI与编程 | 数据读取/清洗/整理 | REVIEWED | 08-AI与编程/resources/pandas-data-analysis.md |
