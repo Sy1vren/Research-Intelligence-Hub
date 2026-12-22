@@ -539,7 +539,12 @@ AI 不得：
 
 失败的实验同样具有科研价值，前提是过程真实、记录完整、分析客观。
 
-## 14. 最终标准
+## 14. 研究可复现性检查
+在研究方案、实验实施、数据分析和成果提交阶段，使用 [研究可复现性检查清单](templates/research-reproducibility-checklist.md) 检查方法、设备、数据处理、软件环境、参数、异常记录和结论边界。清单是团队自查工具，不替代学科规范、伦理审批或资助方要求。
+
+参考：[NASEM《Reproducibility and Replicability in Science》](resources/nasem-reproducibility-replicability-2019.md)。
+
+## 15. 最终标准
 
 **问题真实、方法科学、过程严谨、数据可靠、结果可验证、成果有价值。**
 
