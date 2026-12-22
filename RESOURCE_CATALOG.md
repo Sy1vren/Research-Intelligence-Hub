@@ -19,16 +19,16 @@
 | 03 技术文档 | 2 | 1 | 0 | 1 项 REVIEWED，1 项 VERIFIED |
 | 04 知识产权 | 4 | 0 | 0 | 4 项，均为 REVIEWED |
 | 05 学术论文 | 6 | 0 | 0 | 6 项，均为 REVIEWED |
-| 06 科学研究 | 3 | 0 | 0 | 3 项，均为 REVIEWED |
+| 06 科学研究 | 4 | 0 | 0 | 4 项，均为 REVIEWED；另有研究可复现性检查清单 |
 | 07 专业工程 | 15 | 1 | 0 | 14 项 REVIEWED，1 项 VERIFIED |
 | 08 AI与编程 | 5 | 0 | 0 | 5 项，均为 REVIEWED |
 | 09 文献与数据 | 3 | 0 | 0 | 3 项，均为 REVIEWED |
 | 10 项目管理 | 2 | 0 | 0 | 2 项，均为 REVIEWED；另有3份模板和1项工作流 |
-| **合计** | **44** | **2** | **0** | **42 项 REVIEWED，0 项 DISCOVERED，2 项 VERIFIED** |
+| **合计** | **45** | **2** | **0** | **42 项 REVIEWED，0 项 DISCOVERED，2 项 VERIFIED** |
 
 ## 正式资源卡索引
 
-目前已建立 44 张资源卡：42 项为 REVIEWED、0 项为 DISCOVERED、2 项为 VERIFIED。VERIFIED 仅表示来源、版本、访问条件和许可元数据已核对，不代表已完成实际应用测试。
+目前已建立 45 张资源卡：43 项为 REVIEWED、0 项为 DISCOVERED、2 项为 VERIFIED。VERIFIED 仅表示来源、版本、访问条件和许可元数据已核对，不代表已完成实际应用测试。
 
 | 资源名称 | 模块 | 类型 | 状态 | 资源卡路径 |
 |---|---|---|---|---|
@@ -51,6 +51,7 @@
 | OSF Registrations and Preregistrations Guide | 06 科学研究 | 研究流程指南/模板 | REVIEWED | 06-科学研究/resources/osf-preregistration-guide.md |
 | MIT OCW Statistical Methods | 06 科学研究 | 开放课程/统计学 | REVIEWED | 06-科学研究/resources/mit-ocw-statistical-methods.md |
 | NSF Data Management and Sharing Plan Policy and Engineering Guidance | 06 科学研究 | 科研数据管理与共享政策指南 | REVIEWED | 06-科学研究/resources/nsf-data-management-sharing-plan-2026.md |
+| Reproducibility and Replicability in Science（NASEM, 2019） | 06 科学研究 | 科研可重复性与可复现性研究报告 | REVIEWED | 06-科学研究/resources/nasem-reproducibility-replicability-2019.md |
 | FHWA Bridge Inspection Resources | 07 专业工程 | 桥梁检查手册索引 | REVIEWED | 07-专业工程/resources/fhwa-bridge-inspection-resources.md |
 | FHWA Pavement Design Resources | 07 专业工程 | 路面设计技术资料索引 | REVIEWED | 07-专业工程/resources/fhwa-pavement-design-resources.md |
 | OpenSees Official Documentation | 07 专业工程 | 结构与岩土数值模拟文档 | REVIEWED | 07-专业工程/resources/opensees-official-documentation.md |
