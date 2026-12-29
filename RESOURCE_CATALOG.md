@@ -15,7 +15,7 @@
 | 模块 | 资源卡数量 | VERIFIED | ADAPTED | 说明 |
 |---|---:|---:|---:|---|
 | 01 竞赛与答辩 | 3 | 0 | 0 | 3 项，均为 REVIEWED |
-| 02 项目申报 | 1 | 0 | 0 | 1 项，REVIEWED |
+| 02 项目申报 | 2 | 0 | 0 | 2 项，均为 REVIEWED；另有申报书结构模板和提交前检查清单 |
 | 03 技术文档 | 2 | 1 | 0 | 1 项 REVIEWED，1 项 VERIFIED |
 | 04 知识产权 | 4 | 0 | 0 | 4 项，均为 REVIEWED |
 | 05 学术论文 | 6 | 0 | 0 | 6 项，均为 REVIEWED |
@@ -24,11 +24,11 @@
 | 08 AI与编程 | 5 | 0 | 0 | 5 项，均为 REVIEWED |
 | 09 文献与数据 | 3 | 0 | 0 | 3 项，均为 REVIEWED |
 | 10 项目管理 | 2 | 0 | 0 | 2 项，均为 REVIEWED；另有3份模板和1项工作流 |
-| **合计** | **45** | **2** | **0** | **42 项 REVIEWED，0 项 DISCOVERED，2 项 VERIFIED** |
+| **合计** | **46** | **2** | **0** | **43 项 REVIEWED，0 项 DISCOVERED，2 项 VERIFIED** |
 
 ## 正式资源卡索引
 
-目前已建立 45 张资源卡：43 项为 REVIEWED、0 项为 DISCOVERED、2 项为 VERIFIED。VERIFIED 仅表示来源、版本、访问条件和许可元数据已核对，不代表已完成实际应用测试。
+目前已建立 46 张资源卡：44 项为 REVIEWED、0 项为 DISCOVERED、2 项为 VERIFIED。VERIFIED 仅表示来源、版本、访问条件和许可元数据已核对，不代表已完成实际应用测试。
 
 | 资源名称 | 模块 | 类型 | 状态 | 资源卡路径 |
 |---|---|---|---|---|
@@ -36,6 +36,7 @@
 | 中国国际大学生创新大赛（2025）评审规则发布页 | 01 竞赛与答辩 | 创新创业竞赛评审规则 | REVIEWED | 01-竞赛与答辩/resources/china-international-college-students-innovation-contest-2025.md |
 | 中国国际大学生创新大赛（2026）教育部通知及官方资料入口 | 01 竞赛与答辩 | 官方赛事通知/资料入口 | REVIEWED | 01-竞赛与答辩/resources/china-international-college-students-innovation-contest-2026.md |
 | 2026 年国家自然科学基金申请书改版说明 | 02 项目申报 | 科研项目申请书撰写政策说明 | REVIEWED | 02-项目申报/resources/nsfc-2026-proposal-writing-revision.md |
+| 国家级大学生创新创业训练计划管理办法（教高函〔2019〕13号） | 02 项目申报 | 大学生创新训练项目管理政策 | REVIEWED | 02-项目申报/resources/moe-national-undergraduate-innovation-training-management-measures-2019.md |
 | NASA KSC Technical Documentation Style Guide（KSC-DF-107 Rev F） | 03 技术文档 | 技术文档编写与格式指南 | REVIEWED | 03-技术文档/resources/ksc-technical-documentation-style-guide.md |
 | NASA Systems Engineering Handbook（NASA/SP-2016-6105 Rev 2） | 03 技术文档 | 系统工程过程指南 | VERIFIED | 03-技术文档/resources/nasa-systems-engineering-handbook-rev2.md |
 | 专利审查指南（2023）及第84号令修改（2026年生效） | 04 知识产权 | 专利审查规则 | REVIEWED | 04-知识产权/resources/cnipa-patent-examination-guidelines-2023-amended-2026.md |
