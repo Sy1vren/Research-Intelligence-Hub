@@ -260,3 +260,16 @@ AI 不得：
 ## 资源索引
 
 本模块资源卡统一见 [resources/INDEX.md](resources/INDEX.md)。申报政策和模板必须按项目类型及年度核对。
+
+
+## 10. 本模块资源与模板
+
+资源入口见 [resources/INDEX.md](resources/INDEX.md)。
+
+- 大学生科研训练项目：优先参考教育部《国家级大学生创新创业训练计划管理办法》，同时核对学校当年度通知和实施细则。
+- 国家自然科学基金：必须按项目类型和年度读取 NSFC 正式指南、申请书和通知；2026年申请书改版说明不能替代当年度正式申请书。
+- 自编模板：[大学生科研训练项目申报书结构模板](templates/undergraduate-research-project-proposal-template.md)。
+- 提交前检查：[项目申报书提交前检查清单](templates/project-proposal-pre-submission-checklist.md)。
+
+### AI 使用边界
+AI 可以辅助梳理结构、比较方案和检查表达，但不得直接生成后未经人工核实即提交正式申请材料。国家自然科学基金2026年度申请规定要求核实生成信息与参考文献、如实声明使用情况，并禁止直接使用生成式AI生成申请书；该要求适用范围以NSFC正式规定为准，其他项目须另查其主管部门和学校规则。
