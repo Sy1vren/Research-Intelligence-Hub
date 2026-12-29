@@ -5,6 +5,14 @@
 | 资源 | 类型 | 状态 | 用途 |
 |---|---|---|---|
 | [关于 2026 年国家自然科学基金申请书改版的说明](nsfc-2026-proposal-writing-revision.md) | 科研项目申请政策说明 | REVIEWED | 借鉴“立项依据—研究内容—研究基础”的论证逻辑；不直接替代大学生项目模板 |
+| [国家级大学生创新创业训练计划管理办法](moe-national-undergraduate-innovation-training-management-measures-2019.md) | 大学生创新训练项目管理政策 | REVIEWED | 理解项目实施、负责人职责、经费纪律和结题验收；校级要求仍以本校通知为准 |
+
+## 可直接使用的自编模板
+
+- [大学生科研训练项目申报书结构模板](../templates/undergraduate-research-project-proposal-template.md)：组织立项依据、目标、研究内容、技术路线、创新点、可行性、进度、预算和成果；须映射到当年度正式申报表。
+- [项目申报书提交前检查清单](../templates/project-proposal-pre-submission-checklist.md)：核对资格、政策、研究逻辑、团队条件、预算、诚信与提交格式。
+
+以上均为 RIH 自编工作工具，不是教育部或学校官方表格，不保证立项结果。
 
 ## 使用提醒
 - 区分国家自然科学基金、大学生创新训练计划、校级项目和竞赛申报。
