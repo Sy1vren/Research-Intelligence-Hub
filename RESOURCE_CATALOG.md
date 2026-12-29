@@ -24,7 +24,7 @@
 | 08 AI与编程 | 5 | 0 | 0 | 5 项，均为 REVIEWED |
 | 09 文献与数据 | 3 | 0 | 0 | 3 项，均为 REVIEWED |
 | 10 项目管理 | 2 | 0 | 0 | 2 项，均为 REVIEWED；另有3份模板和1项工作流 |
-| **合计** | **46** | **2** | **0** | **43 项 REVIEWED，0 项 DISCOVERED，2 项 VERIFIED** |
+| **合计** | **46** | **2** | **0** | **44 项 REVIEWED，0 项 DISCOVERED，2 项 VERIFIED** |
 
 ## 正式资源卡索引
 
